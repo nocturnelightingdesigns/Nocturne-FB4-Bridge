@@ -1,0 +1,402 @@
+{
+  "FB4 Laser 1": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 2": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 3": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 4": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 5": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 6": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 7": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 8": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 9": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 10": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 11": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 12": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 13": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 14": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 15": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 16": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 17": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 18": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 19": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 20": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 21": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 22": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 23": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 24": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 25": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 26": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 27": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 28": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 29": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 30": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 31": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 32": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 33": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 34": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 35": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 36": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 37": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 38": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 39": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 40": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 41": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 42": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 43": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 44": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 45": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 46": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 47": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 48": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 49": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  },
+  "FB4 Laser 50": {
+    "master": 255,
+    "size_x": 65535,
+    "size_y": 32768,
+    "pos_x": 32767,
+    "pos_y": 49151,
+    "rot_z": 0
+  }
+}

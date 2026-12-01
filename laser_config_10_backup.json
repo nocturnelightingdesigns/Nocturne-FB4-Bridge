@@ -1,0 +1,60 @@
+{
+  "_help": [
+    "One entry per FB4 laser. 'ma_patch' is the address of the SETUP fixture in MA (universe.address).",
+    "'artnet_universe' is the Art-Net universe MA sends that MA universe on (this show: MA universe 1 = Art-Net 0).",
+    "MA fixture IDs: Setup 101-110, Player 201-210. Player is patched 13 channels after its Setup."
+  ],
+  "lasers": [
+    {
+      "name": "FB4 Laser 1",
+      "ma_patch": "1.001",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 2",
+      "ma_patch": "1.040",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 3",
+      "ma_patch": "1.079",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 4",
+      "ma_patch": "1.118",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 5",
+      "ma_patch": "1.157",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 6",
+      "ma_patch": "1.196",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 7",
+      "ma_patch": "1.235",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 8",
+      "ma_patch": "1.274",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 9",
+      "ma_patch": "1.313",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 10",
+      "ma_patch": "1.352",
+      "artnet_universe": 0
+    }
+  ],
+  "max_fps": 30
+}

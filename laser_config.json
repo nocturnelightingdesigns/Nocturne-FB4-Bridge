@@ -1,0 +1,260 @@
+{
+  "_help": [
+    "One entry per FB4 laser. 'ma_patch' is the address of the SETUP fixture in MA (universe.address).",
+    "'artnet_universe' is the Art-Net universe MA sends that MA universe on: MA universe minus 1.",
+    "13 lasers fit in one universe (13 x 39 = 507 channels); a fixture cannot span two universes."
+  ],
+  "lasers": [
+    {
+      "name": "FB4 Laser 1",
+      "ma_patch": "1.001",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 2",
+      "ma_patch": "1.040",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 3",
+      "ma_patch": "1.079",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 4",
+      "ma_patch": "1.118",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 5",
+      "ma_patch": "1.157",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 6",
+      "ma_patch": "1.196",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 7",
+      "ma_patch": "1.235",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 8",
+      "ma_patch": "1.274",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 9",
+      "ma_patch": "1.313",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 10",
+      "ma_patch": "1.352",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 11",
+      "ma_patch": "1.391",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 12",
+      "ma_patch": "1.430",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 13",
+      "ma_patch": "1.469",
+      "artnet_universe": 0
+    },
+    {
+      "name": "FB4 Laser 14",
+      "ma_patch": "2.001",
+      "artnet_universe": 1
+    },
+    {
+      "name": "FB4 Laser 15",
+      "ma_patch": "2.040",
+      "artnet_universe": 1
+    },
+    {
+      "name": "FB4 Laser 16",
+      "ma_patch": "2.079",
+      "artnet_universe": 1
+    },
+    {
+      "name": "FB4 Laser 17",
+      "ma_patch": "2.118",
+      "artnet_universe": 1
+    },
+    {
+      "name": "FB4 Laser 18",
+      "ma_patch": "2.157",
+      "artnet_universe": 1
+    },
+    {
+      "name": "FB4 Laser 19",
+      "ma_patch": "2.196",
+      "artnet_universe": 1
+    },
+    {
+      "name": "FB4 Laser 20",
+      "ma_patch": "2.235",
+      "artnet_universe": 1
+    },
+    {
+      "name": "FB4 Laser 21",
+      "ma_patch": "2.274",
+      "artnet_universe": 1
+    },
+    {
+      "name": "FB4 Laser 22",
+      "ma_patch": "2.313",
+      "artnet_universe": 1
+    },
+    {
+      "name": "FB4 Laser 23",
+      "ma_patch": "2.352",
+      "artnet_universe": 1
+    },
+    {
+      "name": "FB4 Laser 24",
+      "ma_patch": "2.391",
+      "artnet_universe": 1
+    },
+    {
+      "name": "FB4 Laser 25",
+      "ma_patch": "2.430",
+      "artnet_universe": 1
+    },
+    {
+      "name": "FB4 Laser 26",
+      "ma_patch": "2.469",
+      "artnet_universe": 1
+    },
+    {
+      "name": "FB4 Laser 27",
+      "ma_patch": "3.001",
+      "artnet_universe": 2
+    },
+    {
+      "name": "FB4 Laser 28",
+      "ma_patch": "3.040",
+      "artnet_universe": 2
+    },
+    {
+      "name": "FB4 Laser 29",
+      "ma_patch": "3.079",
+      "artnet_universe": 2
+    },
+    {
+      "name": "FB4 Laser 30",
+      "ma_patch": "3.118",
+      "artnet_universe": 2
+    },
+    {
+      "name": "FB4 Laser 31",
+      "ma_patch": "3.157",
+      "artnet_universe": 2
+    },
+    {
+      "name": "FB4 Laser 32",
+      "ma_patch": "3.196",
+      "artnet_universe": 2
+    },
+    {
+      "name": "FB4 Laser 33",
+      "ma_patch": "3.235",
+      "artnet_universe": 2
+    },
+    {
+      "name": "FB4 Laser 34",
+      "ma_patch": "3.274",
+      "artnet_universe": 2
+    },
+    {
+      "name": "FB4 Laser 35",
+      "ma_patch": "3.313",
+      "artnet_universe": 2
+    },
+    {
+      "name": "FB4 Laser 36",
+      "ma_patch": "3.352",
+      "artnet_universe": 2
+    },
+    {
+      "name": "FB4 Laser 37",
+      "ma_patch": "3.391",
+      "artnet_universe": 2
+    },
+    {
+      "name": "FB4 Laser 38",
+      "ma_patch": "3.430",
+      "artnet_universe": 2
+    },
+    {
+      "name": "FB4 Laser 39",
+      "ma_patch": "3.469",
+      "artnet_universe": 2
+    },
+    {
+      "name": "FB4 Laser 40",
+      "ma_patch": "4.001",
+      "artnet_universe": 3
+    },
+    {
+      "name": "FB4 Laser 41",
+      "ma_patch": "4.040",
+      "artnet_universe": 3
+    },
+    {
+      "name": "FB4 Laser 42",
+      "ma_patch": "4.079",
+      "artnet_universe": 3
+    },
+    {
+      "name": "FB4 Laser 43",
+      "ma_patch": "4.118",
+      "artnet_universe": 3
+    },
+    {
+      "name": "FB4 Laser 44",
+      "ma_patch": "4.157",
+      "artnet_universe": 3
+    },
+    {
+      "name": "FB4 Laser 45",
+      "ma_patch": "4.196",
+      "artnet_universe": 3
+    },
+    {
+      "name": "FB4 Laser 46",
+      "ma_patch": "4.235",
+      "artnet_universe": 3
+    },
+    {
+      "name": "FB4 Laser 47",
+      "ma_patch": "4.274",
+      "artnet_universe": 3
+    },
+    {
+      "name": "FB4 Laser 48",
+      "ma_patch": "4.313",
+      "artnet_universe": 3
+    },
+    {
+      "name": "FB4 Laser 49",
+      "ma_patch": "4.352",
+      "artnet_universe": 3
+    },
+    {
+      "name": "FB4 Laser 50",
+      "ma_patch": "4.391",
+      "artnet_universe": 3
+    }
+  ],
+  "max_fps": 30
+}
