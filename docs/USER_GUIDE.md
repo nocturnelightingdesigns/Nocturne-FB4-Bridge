@@ -14,6 +14,7 @@ The bridge only feeds Capture, so real lasers still need BEYOND or real FB4s. Th
 ---
 
 ## Contents
+0. [Get the bridge](#0-get-the-bridge)
 1. [Quick start](#1-quick-start)
 2. [grandMA2 setup](#2-grandma2-setup)
 3. [Bridge patch](#3-bridge-patch)
@@ -31,11 +32,32 @@ The bridge only feeds Capture, so real lasers still need BEYOND or real FB4s. Th
 
 ---
 
+## 0. Get the bridge
+
+The bridge runs on your own Windows PC next to grandMA2 and Capture. You build the exe once, which takes about a minute.
+
+You need:
+- Windows 10 or 11
+- grandMA2 onPC, with Pangolin's grandMA2 FB4 fixture profiles from **pangolin.com/pages/dmx-profiles**
+- Capture. The licence sets how many lasers you can show: Solo 1, Duet 2, Quartet 4. Without a licence, Capture runs with every feature for 90 minutes but can't save.
+
+Steps:
+1. **Install Python 3** from **python.org → Downloads**. Keep the installer's default options, which also install the `py` launcher that the build script uses.
+2. **Download the bridge.** On **https://github.com/nocturnelightingdesigns/Nocturne-FB4-Bridge**, click the green **Code** button → **Download ZIP**, then unzip it anywhere, for example your Desktop.
+3. **Build the exe.** Open the unzipped folder → `app_source` → double-click **`build_exe.bat`**. If Windows shows "Windows protected your PC", click **More info → Run anyway**. Wait for **Done**.
+4. **`Nocturne FB4 Bridge.exe`** is now in the unzipped top folder, next to `README.md`. Double-click it to start.
+
+If the build fails, send **`app_source\build_log.txt`** from the unzipped folder.
+
+To update, download the ZIP again and repeat steps 2–4. Your patch, settings and setup values are kept in `%APPDATA%\Nocturne FB4 Bridge`, so they carry over.
+
+---
+
 ## 1. Quick start
 
 1. In MA, open **Setup → Network → Network Protocols → Art-Net tab**. Light **Art-Net Output Active** and **Network DMX if Alone**. Right-click the **Mode** cell and pick **OutputBroadcast**.
 2. In MA, patch each laser as **FB4 Setup** (13 ch) at address A and **FB4 Player** (26 ch) at A + 13.
-3. Double-click **`Nocturne FB4 Bridge.exe`**.
+3. Double-click **`Nocturne FB4 Bridge.exe`**. If you don't have it yet, see [0. Get the bridge](#0-get-the-bridge).
 4. Click **Patch… → Generate**, enter the laser count and start universe, then click **Replace list → Save and apply**.
 5. Open your Capture project. The bridge connects by itself, and the status bar reads **Capture: connected**.
 6. In Capture, select a laser fixture. Under **Selected Items → Media**, pick **Nocturne FB4 Bridge – FB4 Laser N**.
