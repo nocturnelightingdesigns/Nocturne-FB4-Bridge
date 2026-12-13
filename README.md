@@ -4,6 +4,8 @@ grandMA2 → Art-Net/sACN → emulated Pangolin FB4 (39-channel profile) → Cap
 
 v1.0.0
 
+**[User guide](docs/USER_GUIDE.md)**: setup in MA and Capture, patching, content, the window, settings, troubleshooting, and the full channel reference.
+
 ## Layout
 - `app_source/`: the Windows app (window, engine, ILDA import, built-in FB4 content)
   - `run_app.py`: run from source: `py run_app.py`
